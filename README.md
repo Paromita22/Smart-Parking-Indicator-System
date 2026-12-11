@@ -44,5 +44,3 @@ images/          Photos of the working prototype
 ## Note
 The sketch in this repository was rebuilt from the code excerpts and logic described in the project report. Pin numbers may differ from the original prototype.
 
-## Team
-Abdullah Al Galib, Refayatul Islam, Paromita Chanda, Maghla Akter
